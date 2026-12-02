@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madhavshukla08.github.io/foodbridge/sitemap.xml
